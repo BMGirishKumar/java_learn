@@ -19,13 +19,25 @@ public class Booking{
     public static void main(String[] args) {
         Booking b1 = new Booking("Girish", 2);
         Booking b2 = new Booking("Asha", 4);
-
+        Booking b3 = new PremiumBooking("Ravi", 3);
         Scanner sc = new Scanner(System.in);
         System.out.println("Enter the price of a seat");
         int price = sc.nextInt();
         sc.close();
+        Booking[] all = { b1, b2, b3 };
+        for (Booking b : all) {
+            System.out.println(b.getCustomer() + " pays " + b.cost(price));
+        }
+    }
+}
 
-        System.out.println(b1.getCustomer() + " pays " + b1.cost(price));
-        System.out.println(b2.getCustomer() + " pays " + b2.cost(price));
+class PremiumBooking extends Booking{
+    public PremiumBooking(String customers,int seats){
+        super(customers,seats);
+    }
+    @Override 
+    public int cost(int price){
+        int total=super.cost(price);
+        return total-total/10;
     }
 }
