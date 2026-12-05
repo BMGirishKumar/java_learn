@@ -16,8 +16,12 @@ public class Exc1 {
         } finally {
             System.out.println("done");
         }
+        try{
+            System.out.println(10 / 0);
+        }catch(java.lang.ArithmeticException e){
+            System.out.println(e);
+        }
 
-        System.out.println(10 / 0);
         System.out.println("never printed");
     }
 }
