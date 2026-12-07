@@ -1,5 +1,7 @@
 import java.util.*;
 
+import day3.String;
+
 public class Booking{
     private String customers;
     private int seats;

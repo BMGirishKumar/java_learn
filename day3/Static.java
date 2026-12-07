@@ -26,7 +26,7 @@ public class Static {
         int local = 5;
         System.out.println(local);
 
-        Static c = null;
         System.out.println(c.balance);
+        Static c = null;
     }
 }
